@@ -1,7 +1,7 @@
 # shiny-winner
-https://stayftdark.github.io/shiny-winner/
+[https://stayftdark.github.io/shiny-winner/](https://ashasongkim.github.io/pinksite/)
 
-Interactive website made for CVHS Honors Software Development course 2024
+Interactive website 
 
 Languages used -- 
 - HTML
