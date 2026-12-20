@@ -1,7 +1,7 @@
 # shiny-winner
 [https://stayftdark.github.io/shiny-winner/](https://ashasongkim.github.io/pinksite/)
 
-Interactive website 
+personalized interactive website 
 
 Languages used -- 
 - HTML
